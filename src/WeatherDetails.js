@@ -4,7 +4,7 @@ function WeatherDetails({ data }) {
   return (
     <>
       {Object.keys(data).length === 0 ? (
-        <h2>Details not FOund</h2>
+        <h4>Details not Found</h4>
       ) : (
         <div>
           <Container>
