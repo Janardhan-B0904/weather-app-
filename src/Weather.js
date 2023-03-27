@@ -30,7 +30,6 @@ const Weather = () => {
         });
       setWeather(Response.data);
     }
-    
   };
   console.log(search);
   console.log(weather);
@@ -59,7 +58,6 @@ const Weather = () => {
       {weather !== undefined ? (
         <div>
           <WeatherDetails data={weather} />
-          weatherdetails
         </div>
       ) : (
         <h2>Weather Details Not found</h2>
