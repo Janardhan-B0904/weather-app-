@@ -8,6 +8,7 @@ const Weather = () => {
     city: "",
     country: "",
   });
+
   const [weather, setWeather] = useState([]);
 
   const handleChange = (e) => {

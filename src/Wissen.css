@@ -1,0 +1,64 @@
+h1, p,label {
+    font-family: Lato;
+  }
+  input{
+    margin-top: 5px;
+    width: 60%;
+    height: 38px;
+    border:  1.5px solid rgb(128, 120, 120);
+    border-radius: 5px;
+    
+  }
+  input[type="password"] {
+  border: none;
+  height: 29px;
+  
+  }
+  input, select, textarea{
+    color: rgb(27, 14, 206);
+    font-size: 15px;
+  }
+  label{
+    opacity: 50%;
+    font-size: 15px;
+  }
+  input[type="checkbox"] {
+    margin-top: 10px;
+    width: 15px;
+    height: 30px;
+    margin-bottom: 10px;
+    
+  }
+  span{
+    margin-top: 10px;
+  }
+  .checkbox{
+    display: flex;
+    width: 60%;
+  }
+  
+  img{
+    margin-left: 35px;
+  }
+  .password{
+    margin-top: 5px;
+    width: 60%;
+    height: 38px;
+    border:  1.5px solid rgb(128, 120, 120);
+    border-radius: 5px;
+  }
+  button{
+    border: none;
+    width: 60%;
+    height: 40px;
+    border-radius: 5px;
+    margin: auto;
+    background-color: blue;
+    color: aliceblue;
+  }
+  .p{
+    color: blue;
+      margin-top: 60px;
+      margin-left: 20px;
+      
+  }
